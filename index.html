@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lambda — IA a medida para empresas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+
+    /* Hero: warm pink-lavender at top fading to white */
+    .hero-gradient {
+      background: linear-gradient(180deg,
+        #EDD5FA 0%,
+        #EBD9FC 10%,
+        #EDE9FE 28%,
+        #F3EFFF 50%,
+        #F9F7FF 70%,
+        #FFFFFF 100%
+      );
+    }
+
+    /* Feature sections: very light violet tint */
+    .section-violet {
+      background-color: #F0EEF8;
+    }
+    .section-violet-2 {
+      background-color: #ECEAF5;
+    }
+
+    /* CTA: lavender gradient matching hero warmth */
+    .cta-gradient {
+      background: linear-gradient(135deg, #EDD5FA 0%, #DDD6FE 45%, #C4B5FD 100%);
+    }
+
+    /* FAQ chevron toggle */
+    details summary::-webkit-details-marker { display: none; }
+    details summary { list-style: none; }
+    details[open] .icon-plus { display: none; }
+    details:not([open]) .icon-minus { display: none; }
+  </style>
+</head>
+<body class="bg-white text-gray-900 antialiased">
+
+  <!-- ═══════════════════════ NAV ═══════════════════════ -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-sm border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+      <!-- Logo -->
+      <div class="flex items-center gap-1.5">
+        <div class="w-6 h-6 bg-violet-600 rounded-md flex items-center justify-center">
+          <span class="text-white text-xs font-bold">λ</span>
+        </div>
+        <span class="text-sm font-bold tracking-tight text-gray-900">Lambda</span>
+      </div>
+      <!-- Links -->
+      <div class="hidden md:flex items-center gap-6 text-sm text-gray-500 font-medium">
+        <a href="#" class="hover:text-gray-900 transition-colors">Servicios</a>
+        <a href="#" class="hover:text-gray-900 transition-colors">Cómo funciona</a>
+        <a href="#" class="hover:text-gray-900 transition-colors">Casos de uso</a>
+        <a href="#" class="hover:text-gray-900 transition-colors">Precios</a>
+        <a href="#" class="hover:text-gray-900 transition-colors">Blog</a>
+      </div>
+      <!-- Actions -->
+      <div class="flex items-center gap-3">
+        <a href="#" class="text-sm text-gray-500 font-medium hover:text-gray-900 transition-colors">Iniciar sesión</a>
+        <a href="#" class="text-sm bg-orange-500 text-white px-4 py-1.5 rounded-lg font-semibold hover:bg-orange-600 transition-colors">Contactar</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section class="hero-gradient pt-28 pb-0 text-center overflow-hidden">
+    <div class="max-w-3xl mx-auto px-6">
+      <!-- Badge -->
+      <div class="inline-flex items-center gap-2 bg-white border border-gray-200 rounded-full px-3.5 py-1 text-xs text-gray-500 font-medium mb-6 shadow-sm">
+        <span class="w-1.5 h-1.5 bg-violet-500 rounded-full"></span>
+        Automatización inteligente a medida para empresas
+      </div>
+      <!-- Heading -->
+      <h1 class="text-5xl md:text-[58px] leading-[1.08] font-bold text-gray-900 mb-5 tracking-tight">
+        IA verdaderamente<br>personalizada para ti
+      </h1>
+      <!-- Subtitle -->
+      <p class="text-base text-gray-500 leading-relaxed max-w-xl mx-auto mb-8">
+        Diseñamos e implementamos automatizaciones de inteligencia artificial a medida para que tu empresa trabaje más rápido, mejor y sin límites.
+      </p>
+      <!-- CTA -->
+      <a href="#" class="inline-flex items-center bg-orange-500 text-white px-7 py-3 rounded-xl font-semibold text-[15px] hover:bg-orange-600 transition-colors shadow-md shadow-orange-200 mb-14">
+        Habla con nosotros
+      </a>
+    </div>
+
+    <!-- Product mockup -->
+    <div class="max-w-5xl mx-auto px-6 relative">
+      <div class="relative w-full">
+        <!-- Browser chrome bar -->
+        <div class="bg-gray-100/90 backdrop-blur-sm rounded-t-2xl border border-gray-200 border-b-0 px-4 py-2.5 flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-red-400 flex-shrink-0"></span>
+          <span class="w-3 h-3 rounded-full bg-yellow-400 flex-shrink-0"></span>
+          <span class="w-3 h-3 rounded-full bg-green-400 flex-shrink-0"></span>
+          <div class="ml-2 flex-1 bg-white rounded-md px-3 py-[3px] text-[11px] text-gray-400 border border-gray-200 text-left max-w-xs">
+            app.lambda.ai/dashboard
+          </div>
+        </div>
+        <!-- App screenshot -->
+        <img
+          src="https://placehold.co/1100x560/1e1b4b/818cf8?text=Captura+de+pantalla+del+producto+(sustituir)"
+          alt="Interfaz de Lambda"
+          class="w-full border-x border-b border-gray-200 shadow-2xl shadow-violet-300/40 object-cover"
+        >
+        <!-- Phone overlay — bottom-right -->
+        <div class="absolute -right-3 bottom-0 w-[16%] hidden md:block">
+          <img
+            src="https://placehold.co/200x380/4c1d95/a78bfa?text=App"
+            alt="App móvil Lambda"
+            class="w-full rounded-2xl border-2 border-violet-200 shadow-2xl shadow-violet-400/30"
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ SOCIAL PROOF ═══════════════════════ -->
+  <section class="bg-white py-10 border-b border-gray-100">
+    <div class="max-w-5xl mx-auto px-6">
+      <p class="text-center text-[11px] text-gray-400 uppercase tracking-widest font-semibold mb-7">Empresas que confían en nosotros</p>
+      <div class="flex items-center justify-center flex-wrap gap-10 grayscale opacity-40">
+        <img src="https://placehold.co/110x28/d1d5db/6b7280?text=Empresa+1" alt="Logo 1" class="h-6 object-contain">
+        <img src="https://placehold.co/110x28/d1d5db/6b7280?text=Empresa+2" alt="Logo 2" class="h-6 object-contain">
+        <img src="https://placehold.co/110x28/d1d5db/6b7280?text=Empresa+3" alt="Logo 3" class="h-6 object-contain">
+        <img src="https://placehold.co/110x28/d1d5db/6b7280?text=Empresa+4" alt="Logo 4" class="h-6 object-contain">
+        <img src="https://placehold.co/110x28/d1d5db/6b7280?text=Empresa+5" alt="Logo 5" class="h-6 object-contain">
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ HOW IT WORKS ═══════════════════════ -->
+  <section class="bg-white py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-14">Cómo funciona</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+
+        <div class="text-center">
+          <div class="w-11 h-11 bg-violet-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-5 h-5 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-gray-900 mb-1.5 text-sm">Analizamos</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Estudiamos tus procesos para detectar dónde la IA genera más valor.</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-11 h-11 bg-violet-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-5 h-5 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-gray-900 mb-1.5 text-sm">Diseñamos</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Creamos una solución a medida adaptada a tus necesidades exactas.</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-11 h-11 bg-violet-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-5 h-5 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-gray-900 mb-1.5 text-sm">Implementamos</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Integramos la automatización directamente en tu flujo de trabajo.</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-11 h-11 bg-violet-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-5 h-5 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-gray-900 mb-1.5 text-sm">Optimizamos</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Monitorizamos y mejoramos continuamente los resultados obtenidos.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FEATURE 1: Supera los límites ═══════════════════════ -->
+  <section class="section-violet py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
+        <!-- Left: text -->
+        <div>
+          <h2 class="text-[30px] leading-tight font-bold text-gray-900 mb-4">
+            Supera los límites<br>de tu empresa
+          </h2>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">
+            Automatiza las tareas repetitivas que consumen el tiempo de tu equipo y deja que la inteligencia artificial haga el trabajo pesado.
+          </p>
+          <p class="text-gray-500 text-sm leading-relaxed mb-8">
+            Nuestras soluciones se integran perfectamente con tus sistemas actuales, sin interrupciones ni grandes curvas de aprendizaje.
+          </p>
+          <a href="#" class="inline-flex items-center gap-2 bg-violet-600 text-white text-sm px-5 py-2.5 rounded-lg font-semibold hover:bg-violet-700 transition-colors">
+            Explorar soluciones
+          </a>
+        </div>
+        <!-- Right: stacked UI cards -->
+        <div class="space-y-3">
+          <div class="bg-white rounded-2xl p-4 shadow-md border border-gray-100">
+            <img
+              src="https://placehold.co/460x140/1e1b4b/818cf8?text=Captura+de+funcionalidad+(sustituir)"
+              alt="Funcionalidad 1"
+              class="w-full rounded-xl object-cover"
+            >
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="bg-white rounded-2xl p-3 shadow-md border border-gray-100">
+              <img
+                src="https://placehold.co/200x100/312e81/a5b4fc?text=Función+A"
+                alt="Función A"
+                class="w-full rounded-lg object-cover"
+              >
+            </div>
+            <div class="bg-white rounded-2xl p-3 shadow-md border border-gray-100">
+              <img
+                src="https://placehold.co/200x100/4c1d95/c4b5fd?text=Función+B"
+                alt="Función B"
+                class="w-full rounded-lg object-cover"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FEATURE 2: Automatiza y escala ═══════════════════════ -->
+  <section class="section-violet-2 py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
+        <!-- Left: UI image -->
+        <div class="bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden">
+          <img
+            src="https://placehold.co/520x360/1e1b4b/818cf8?text=Imagen+de+automatización+(sustituir)"
+            alt="Automatización Lambda"
+            class="w-full object-cover"
+          >
+        </div>
+        <!-- Right: text -->
+        <div>
+          <h2 class="text-[30px] leading-tight font-bold text-gray-900 mb-4">
+            Automatiza y escala<br>sin esfuerzo
+          </h2>
+          <p class="text-gray-500 text-sm leading-relaxed mb-6">
+            Desde atención al cliente hasta análisis de datos, diseñamos automatizaciones que crecen con tu negocio sin que tengas que preocuparte por nada.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <span class="w-5 h-5 bg-violet-100 rounded-full flex items-center justify-center flex-shrink-0">
+                <svg class="w-2.5 h-2.5 text-violet-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+              </span>
+              Integración con tus herramientas actuales
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <span class="w-5 h-5 bg-violet-100 rounded-full flex items-center justify-center flex-shrink-0">
+                <svg class="w-2.5 h-2.5 text-violet-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+              </span>
+              Soluciones escalables que crecen contigo
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <span class="w-5 h-5 bg-violet-100 rounded-full flex items-center justify-center flex-shrink-0">
+                <svg class="w-2.5 h-2.5 text-violet-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                </svg>
+              </span>
+              Soporte continuo y optimización constante
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ TESTIMONIALS ═══════════════════════ -->
+  <section class="bg-white py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-[30px] leading-tight font-bold text-center text-gray-900 mb-3">
+        Para empresas que quieren trabajar de forma<br>más inteligente, mejor y más rápida
+      </h2>
+      <p class="text-center text-gray-400 text-sm mb-12 max-w-md mx-auto">
+        Únete a las empresas que ya han transformado sus operaciones con nuestras soluciones de IA.
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+        <div class="bg-gray-50 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex gap-0.5 mb-4">
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-gray-600 text-[13px] leading-relaxed mb-5">"Lambda transformó completamente nuestra gestión de clientes. Ahora procesamos el triple de consultas en la mitad del tiempo."</p>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <img src="https://placehold.co/36x36/e5e7eb/9ca3af?text=AV" alt="Ana Valdés" class="w-9 h-9 rounded-full object-cover flex-shrink-0">
+            <div>
+              <p class="font-semibold text-gray-900 text-[13px]">Ana Valdés</p>
+              <p class="text-gray-400 text-xs">CEO, TechCorp</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gray-50 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex gap-0.5 mb-4">
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-gray-600 text-[13px] leading-relaxed mb-5">"La automatización que Lambda implementó nos ha ahorrado más de 40 horas semanales. El ROI fue completamente inmediato."</p>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <img src="https://placehold.co/36x36/e5e7eb/9ca3af?text=MR" alt="Miguel Ruiz" class="w-9 h-9 rounded-full object-cover flex-shrink-0">
+            <div>
+              <p class="font-semibold text-gray-900 text-[13px]">Miguel Ruiz</p>
+              <p class="text-gray-400 text-xs">Director de Ops., InnovateCo</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gray-50 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex gap-0.5 mb-4">
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-gray-600 text-[13px] leading-relaxed mb-5">"Increíble cómo adaptaron la solución exactamente a nuestras necesidades. No es un producto genérico, es realmente nuestro."</p>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <img src="https://placehold.co/36x36/e5e7eb/9ca3af?text=LM" alt="Laura Martínez" class="w-9 h-9 rounded-full object-cover flex-shrink-0">
+            <div>
+              <p class="font-semibold text-gray-900 text-[13px]">Laura Martínez</p>
+              <p class="text-gray-400 text-xs">Fundadora, ScaleUp</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PRIVATE BY DESIGN ═══════════════════════ -->
+  <section class="py-20" style="background-color: #182D1E;">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
+        <!-- Left: text -->
+        <div>
+          <h2 class="text-[30px] leading-tight font-bold text-white mb-4">Privacidad<br>por diseño</h2>
+          <p class="text-sm leading-relaxed mb-8" style="color: #7EC8A4;">
+            Tus datos son tuyos. Trabajamos con los más altos estándares de seguridad y privacidad para proteger la información de tu empresa en todo momento.
+          </p>
+          <a href="#" class="inline-flex items-center bg-white text-gray-900 text-sm px-5 py-2.5 rounded-lg font-semibold hover:bg-gray-50 transition-colors">
+            Conocer más
+          </a>
+        </div>
+        <!-- Right: feature list -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-4 rounded-xl p-4" style="background-color: rgba(255,255,255,0.07);">
+            <div class="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0" style="background-color: #25603E;">
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-semibold text-white text-sm">Encriptación de extremo a extremo</p>
+              <p class="text-xs mt-0.5" style="color: #7EC8A4;">Tus datos siempre protegidos</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-xl p-4" style="background-color: rgba(255,255,255,0.07);">
+            <div class="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0" style="background-color: #25603E;">
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-semibold text-white text-sm">Cumplimiento GDPR</p>
+              <p class="text-xs mt-0.5" style="color: #7EC8A4;">Normativa europea de protección de datos</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-xl p-4" style="background-color: rgba(255,255,255,0.07);">
+            <div class="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0" style="background-color: #25603E;">
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-semibold text-white text-sm">Servidores en Europa</p>
+              <p class="text-xs mt-0.5" style="color: #7EC8A4;">Infraestructura local y segura</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ MAKE WORK ENJOYABLE ═══════════════════════ -->
+  <section class="bg-white py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
+        <!-- Left: feature list -->
+        <div>
+          <h2 class="text-[30px] leading-tight font-bold text-gray-900 mb-3">
+            Haz tu empresa más<br>eficiente y rentable
+          </h2>
+          <p class="text-gray-400 text-sm leading-relaxed mb-8">
+            Cada automatización está pensada para liberar el tiempo de tu equipo y multiplicar su capacidad de producción.
+          </p>
+          <ul class="space-y-5">
+            <li class="flex items-start gap-4">
+              <div class="w-9 h-9 bg-violet-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-900 text-sm mb-1">Atención al cliente 24/7</h4>
+                <p class="text-xs text-gray-400 leading-relaxed">Bots inteligentes que resuelven consultas con la misma calidad que un agente humano, a cualquier hora.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <div class="w-9 h-9 bg-violet-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-900 text-sm mb-1">Análisis de datos en tiempo real</h4>
+                <p class="text-xs text-gray-400 leading-relaxed">Convierte tus datos en insights accionables con paneles de IA actualizados al instante.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-4">
+              <div class="w-9 h-9 bg-violet-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-900 text-sm mb-1">Procesos internos automatizados</h4>
+                <p class="text-xs text-gray-400 leading-relaxed">Desde facturación hasta RRHH, automatizamos los procesos que más tiempo y recursos consumen.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <!-- Right: product image -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+          <img
+            src="https://placehold.co/520x400/1e1b4b/818cf8?text=Imagen+de+producto+(sustituir)"
+            alt="Dashboard Lambda"
+            class="w-full object-cover"
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CTA / DOWNLOAD ═══════════════════════ -->
+  <section class="cta-gradient py-24">
+    <div class="max-w-xl mx-auto px-6 text-center">
+      <h2 class="text-[40px] leading-tight font-bold text-gray-900 mb-4">
+        Impulsa tu empresa<br>con IA hoy mismo
+      </h2>
+      <p class="text-gray-700 text-sm leading-relaxed mb-10">
+        Habla con nuestro equipo y descubre cómo podemos transformar tus procesos con inteligencia artificial a medida.
+      </p>
+      <a href="#" class="inline-flex items-center bg-orange-500 text-white px-9 py-3.5 rounded-xl font-semibold text-[15px] hover:bg-orange-600 transition-colors shadow-lg shadow-orange-300/40">
+        Solicitar una consulta gratuita
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FORMULARIO DE CONTACTO ═══════════════════════ -->
+  <section class="section-violet py-20" id="contacto">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-[30px] leading-tight font-bold text-gray-900 mb-3">¿Listo para transformar tu negocio?</h2>
+        <p class="text-gray-400 text-sm max-w-lg mx-auto">Cuéntanos sobre tu empresa y te contactaremos con una propuesta personalizada.</p>
+      </div>
+      <div class="max-w-3xl mx-auto">
+
+        <!-- Success state -->
+        <div id="success-message" class="hidden text-center py-14 bg-white rounded-2xl shadow-lg border border-gray-100 px-8">
+          <div class="w-16 h-16 bg-violet-100 rounded-full flex items-center justify-center mx-auto mb-5">
+            <svg class="w-8 h-8 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">¡Mensaje recibido!</h3>
+          <p class="text-gray-400 text-sm">Nos pondremos en contacto contigo en breve.</p>
+        </div>
+
+        <!-- Form -->
+        <form id="lead-form" class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 md:p-10">
+
+          <!-- Row 1: Nombre + Empresa -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-1.5">Nombre <span class="text-red-400">*</span></label>
+              <input type="text" name="nombre" placeholder="Tu nombre" required
+                class="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition-all bg-white">
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-1.5">Nombre de la empresa <span class="text-red-400">*</span></label>
+              <input type="text" name="empresa" placeholder="Tu empresa" required
+                class="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition-all bg-white">
+            </div>
+          </div>
+
+          <!-- Row 2: Email + URL -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-1.5">Correo electrónico <span class="text-red-400">*</span></label>
+              <input type="email" name="email" placeholder="tu@empresa.com" required
+                class="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition-all bg-white">
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-1.5">
+                URL de la página web
+                <span class="ml-2 text-xs font-normal text-gray-400 bg-gray-100 px-2 py-0.5 rounded-full">Opcional</span>
+              </label>
+              <input type="text" name="url" placeholder="https://tuempresa.com"
+                class="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition-all bg-white">
+            </div>
+          </div>
+
+          <!-- Row 3: Presupuesto -->
+          <div class="mb-4">
+            <label class="block text-sm font-semibold text-gray-700 mb-1.5">Presupuesto <span class="text-red-400">*</span></label>
+            <div class="relative">
+              <select name="presupuesto" required
+                class="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition-all bg-white appearance-none cursor-pointer">
+                <option value="" disabled selected>Selecciona un rango de presupuesto</option>
+                <option value="Menos de $1,000">Menos de $1,000</option>
+                <option value="$1,000 - $5,000">$1,000 - $5,000</option>
+                <option value="$5,000 - $20,000">$5,000 - $20,000</option>
+                <option value="$20,000 - $100,000">$20,000 - $100,000</option>
+                <option value="Mas de $100,000">Mas de $100,000</option>
+              </select>
+              <div class="pointer-events-none absolute inset-y-0 right-3 flex items-center">
+                <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 4: Info adicional -->
+          <div class="mb-6">
+            <label class="block text-sm font-semibold text-gray-700 mb-1.5">Información adicional</label>
+            <textarea name="info" rows="4" placeholder="Cuéntanos sobre tu proyecto, necesidades o cualquier detalle relevante…"
+              class="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition-all bg-white resize-none"></textarea>
+          </div>
+
+          <!-- Inline error -->
+          <div id="error-message" class="hidden mb-4 p-4 bg-red-50 border border-red-200 rounded-lg text-red-700 text-sm font-medium"></div>
+
+          <!-- Submit -->
+          <div class="flex justify-end">
+            <button type="submit" id="submit-btn"
+              class="inline-flex items-center justify-center gap-2 bg-orange-500 text-white px-8 py-3 rounded-xl font-semibold text-[15px] hover:bg-orange-600 transition-colors shadow-md shadow-orange-200/60 w-full md:w-auto disabled:opacity-60 disabled:cursor-not-allowed">
+              Enviar solicitud
+            </button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FAQ ═══════════════════════ -->
+  <section class="bg-white py-20">
+    <div class="max-w-2xl mx-auto px-6">
+      <h2 class="text-[30px] font-bold text-gray-900 mb-10">Preguntas frecuentes</h2>
+      <div class="divide-y divide-gray-100">
+
+        <details class="py-5 group">
+          <summary class="font-semibold text-gray-900 text-sm cursor-pointer flex items-center justify-between select-none">
+            ¿Cuánto tiempo tarda en implementarse una solución?
+            <span class="icon-plus text-gray-400 text-xl font-light ml-4 flex-shrink-0">+</span>
+            <span class="icon-minus text-gray-400 text-xl font-light ml-4 flex-shrink-0">−</span>
+          </summary>
+          <p class="text-gray-400 text-sm leading-relaxed mt-3 pr-8">Depende de la complejidad del proyecto, pero generalmente entre 2 y 8 semanas desde el análisis inicial hasta la puesta en marcha.</p>
+        </details>
+
+        <details class="py-5">
+          <summary class="font-semibold text-gray-900 text-sm cursor-pointer flex items-center justify-between select-none">
+            ¿Necesito conocimientos técnicos para usar las soluciones?
+            <span class="icon-plus text-gray-400 text-xl font-light ml-4 flex-shrink-0">+</span>
+            <span class="icon-minus text-gray-400 text-xl font-light ml-4 flex-shrink-0">−</span>
+          </summary>
+          <p class="text-gray-400 text-sm leading-relaxed mt-3 pr-8">No. Diseñamos todas nuestras soluciones para que sean intuitivas y fáciles de usar. Además, formamos a tu equipo en el uso de las herramientas.</p>
+        </details>
+
+        <details class="py-5">
+          <summary class="font-semibold text-gray-900 text-sm cursor-pointer flex items-center justify-between select-none">
+            ¿Se puede integrar con mis sistemas actuales?
+            <span class="icon-plus text-gray-400 text-xl font-light ml-4 flex-shrink-0">+</span>
+            <span class="icon-minus text-gray-400 text-xl font-light ml-4 flex-shrink-0">−</span>
+          </summary>
+          <p class="text-gray-400 text-sm leading-relaxed mt-3 pr-8">Sí, nos especializamos en integraciones. Podemos conectar nuestras soluciones con prácticamente cualquier software que ya estés usando.</p>
+        </details>
+
+        <details class="py-5">
+          <summary class="font-semibold text-gray-900 text-sm cursor-pointer flex items-center justify-between select-none">
+            ¿Cómo garantizan la seguridad de mis datos?
+            <span class="icon-plus text-gray-400 text-xl font-light ml-4 flex-shrink-0">+</span>
+            <span class="icon-minus text-gray-400 text-xl font-light ml-4 flex-shrink-0">−</span>
+          </summary>
+          <p class="text-gray-400 text-sm leading-relaxed mt-3 pr-8">Trabajamos con encriptación de extremo a extremo, cumplimos la normativa GDPR y todos los datos se almacenan en servidores seguros en Europa.</p>
+        </details>
+
+        <details class="py-5">
+          <summary class="font-semibold text-gray-900 text-sm cursor-pointer flex items-center justify-between select-none">
+            ¿Qué pasa después de la implementación?
+            <span class="icon-plus text-gray-400 text-xl font-light ml-4 flex-shrink-0">+</span>
+            <span class="icon-minus text-gray-400 text-xl font-light ml-4 flex-shrink-0">−</span>
+          </summary>
+          <p class="text-gray-400 text-sm leading-relaxed mt-3 pr-8">Ofrecemos soporte continuo, monitorización y optimización de todas nuestras soluciones. Somos tu socio tecnológico a largo plazo.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="bg-gray-50 border-t border-gray-100 pt-14 pb-10">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-12">
+        <!-- Brand -->
+        <div class="col-span-2">
+          <div class="flex items-center gap-1.5 mb-3">
+            <div class="w-6 h-6 bg-violet-600 rounded-md flex items-center justify-center">
+              <span class="text-white text-xs font-bold">λ</span>
+            </div>
+            <span class="text-sm font-bold tracking-tight text-gray-900">Lambda</span>
+          </div>
+          <p class="text-gray-400 text-xs leading-relaxed max-w-[220px]">
+            Automatizaciones de inteligencia artificial a medida para empresas que quieren liderar el futuro.
+          </p>
+        </div>
+        <!-- Col 1 -->
+        <div>
+          <h4 class="font-semibold text-gray-900 mb-3 text-[11px] uppercase tracking-wider">Empresa</h4>
+          <ul class="space-y-2 text-xs text-gray-400">
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Sobre nosotros</a></li>
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Equipo</a></li>
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Blog</a></li>
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Carreras</a></li>
+          </ul>
+        </div>
+        <!-- Col 2 -->
+        <div>
+          <h4 class="font-semibold text-gray-900 mb-3 text-[11px] uppercase tracking-wider">Servicios</h4>
+          <ul class="space-y-2 text-xs text-gray-400">
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Automatización</a></li>
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Análisis de datos</a></li>
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Chatbots IA</a></li>
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Consultoría</a></li>
+          </ul>
+        </div>
+        <!-- Col 3 -->
+        <div>
+          <h4 class="font-semibold text-gray-900 mb-3 text-[11px] uppercase tracking-wider">Legal</h4>
+          <ul class="space-y-2 text-xs text-gray-400">
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Privacidad</a></li>
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Términos</a></li>
+            <li><a href="#" class="hover:text-gray-700 transition-colors">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <!-- Bottom bar -->
+      <div class="border-t border-gray-200 pt-6 flex items-center justify-between text-xs text-gray-400">
+        <p>© 2024 Lambda. Todos los derechos reservados.</p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-gray-600 transition-colors">Twitter</a>
+          <a href="#" class="hover:text-gray-600 transition-colors">LinkedIn</a>
+          <a href="#" class="hover:text-gray-600 transition-colors">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+<script>
+  document.getElementById('lead-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const form = e.target;
+    const btn = document.getElementById('submit-btn');
+    const errorDiv = document.getElementById('error-message');
+
+    btn.disabled = true;
+    btn.innerHTML = `
+      <svg class="animate-spin w-4 h-4" fill="none" viewBox="0 0 24 24">
+        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path>
+      </svg>
+      Enviando…`;
+    errorDiv.classList.add('hidden');
+
+    const payload = {
+      nombre: form.nombre.value.trim(),
+      empresa: form.empresa.value.trim(),
+      email: form.email.value.trim(),
+      url: form.url.value.trim(),
+      presupuesto: form.presupuesto.value,
+      info: form.info.value.trim()
+    };
+
+    try {
+      const res = await fetch('/api/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json();
+
+      if (data.success) {
+        form.classList.add('hidden');
+        document.getElementById('success-message').classList.remove('hidden');
+      } else {
+        errorDiv.textContent = data.message || 'Ocurrió un error. Por favor, inténtalo de nuevo.';
+        errorDiv.classList.remove('hidden');
+        btn.disabled = false;
+        btn.textContent = 'Enviar solicitud';
+      }
+    } catch {
+      errorDiv.textContent = 'Error de conexión. Por favor, inténtalo de nuevo.';
+      errorDiv.classList.remove('hidden');
+      btn.disabled = false;
+      btn.textContent = 'Enviar solicitud';
+    }
+  });
+</script>
+
+</body>
+</html>
